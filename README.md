@@ -132,7 +132,8 @@ $ sudo initialize satyam --profile
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyam123324&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyam123324&theme=tokyo-night&hide_border=true&area=true" width="0" height="0" alt=""/>
+  <img src="https://streak-stats.demolab.com/?user=Satyam123324&theme=tokyonight&hide_border=true&mode=weekly" alt="weekly streak"/>
 </div>
 
 <!-- ==================== SNAKE ==================== -->
